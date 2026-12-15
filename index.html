@@ -192,7 +192,8 @@
   .combo-steps span{ flex:none; width:34px; height:34px; border-radius:50%; display:grid; place-items:center; font-family:var(--font-num); font-weight:800; font-size:0.85rem; background:#1B1206; color:#F0D66B; }
 
   /* ============ Dịch vụ khác ============ */
-  .more-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem; }
+  .more-grid{ display:grid; grid-template-columns:repeat(6,1fr); gap:1.2rem; }
+  .more-grid > *{ grid-column:span 2; } .more-grid > *:nth-child(n+4){ grid-column:span 3; }
   .more-card{ display:flex; flex-direction:column; padding:1.4rem; border-radius:12px; background:var(--card-bg); border:1px solid var(--card-line); scroll-margin-top:110px; }
   .more-card .thumb{ width:56px; height:56px; border-radius:12px; overflow:hidden; border:1px solid var(--card-line); display:grid; place-items:center; color:var(--accent); background:var(--bg); }
   .more-card .thumb img{ width:100%; height:100%; object-fit:cover; }
@@ -390,6 +391,7 @@
     .core-card{ flex-direction:row; }
     .core-card .media{ width:38%; aspect-ratio:auto; flex:none; }
     .more-grid{ grid-template-columns:1fr 1fr; }
+    .more-grid > *, .more-grid > *:nth-child(n+4){ grid-column:auto; }
     .steps{ grid-template-columns:1fr 1fr; }
     .price-grid{ grid-template-columns:1fr 1fr; gap:1.6rem 1.2rem; }
     .results{ grid-template-columns:1fr; }
@@ -1273,7 +1275,13 @@
           <p>Landing page, website bán hàng xây bằng AI — load nhanh, chuẩn SEO, sẵn sàng chạy quảng cáo.</p>
           <a href="lien-he.html?dv=website">Bắt đầu xây website →</a>
         </div>
-        <div class="more-card" id="truyen-tranh-marketing" style="--i:3">
+        <div class="more-card" id="it-care" style="--i:3">
+          <div class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h3>Hỗ trợ công nghệ · IT Care</h3>
+          <p>Sửa lỗi máy tính, cài phần mềm, lấy lại tài khoản, thiết lập công cụ làm việc online — hỗ trợ từ xa, xong việc mới thanh toán.</p>
+          <a href="itcare/">Nhờ hỗ trợ →</a>
+        </div>
+        <div class="more-card" id="truyen-tranh-marketing" style="--i:4">
           <div class="thumb"><img decoding="async" src="assets/svc-brand.webp" alt="" loading="lazy"></div>
           <h3>Truyện tranh Marketing</h3>
           <p>Kiến thức marketing kể lại bằng truyện tranh — dễ hiểu, dễ nhớ cho người bận rộn. Đăng mỗi tuần trên fanpage.</p>
