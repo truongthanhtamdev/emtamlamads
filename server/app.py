@@ -216,7 +216,7 @@ AI_MODEL_DEFAULT = "claude-opus-5-5"
 SLOTS = ["8h – 11h", "11h – 14h", "14h – 17h", "19h – 21h"]
 SERVICES = ["Tư vấn 1:1 gói vận hành Ads + Edit clip", "Tư vấn chạy quảng cáo", "Học thử khoá Quay · Chụp & Dựng",
             "Tư vấn khoá Facebook Ads + Instagram Ads", "Tư vấn khoá Làm Website bằng Vibe Code",
-            "Tư vấn combo khoá học", "Khác"]
+            "Tư vấn combo khoá học", "Hỗ trợ công nghệ (IT Care)", "Khác"]
 CHAT_MAX_TURNS = 30          # số tin khách tối đa trong một cuộc chat
 CHAT_IDLE = 3 * 3600         # cuộc chat bỏ dở quá 3 giờ thì xoá khỏi bộ nhớ
 _chats = {}
@@ -262,6 +262,10 @@ THÔNG TIN DỊCH VỤ
 - Không cần biết code: mô tả bằng tiếng Việt, AI viết code. Ra website chạy trên tên miền của học viên.
 - Nội dung: mua & setup tên miền; dựng & đưa website lên mạng; làm việc với AI Claude Code; tối ưu & thêm chức năng.
 - Cần laptop và tài khoản Claude trả phí (giảng viên hướng dẫn chọn gói trước buổi học); tên miền tính riêng. Website emtamlamads.com cũng được làm bằng cách này. Đây không phải chương trình chính thức của Anthropic.
+
+7) Hỗ trợ công nghệ · IT Care (trang emtamlamads.com/itcare/) — cho chủ shop, freelancer, văn phòng nhỏ
+- Sửa lỗi & cài đặt (Windows, Office, phần mềm), làm hộ việc số (tài khoản, email, fanpage, file, biểu mẫu), thiết lập công cụ làm việc online cho shop/nhóm, chăm sóc IT định kỳ.
+- Hỗ trợ từ xa; kiểm tra lỗi miễn phí, báo giá trước khi làm, xong việc khách dùng thử ổn mới thanh toán. Chưa có bảng giá cố định — giá tuỳ việc.
 
 Hình thức các khoá học: học 1 kèm 1 (kèm riêng từng người, không học chung lớp, không có lịch khai giảng), online hoặc trực tiếp tại chỗ — khách chọn; lịch học linh hoạt theo thời gian của khách, đăng ký là xếp lịch.
 
